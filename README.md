@@ -7,3 +7,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | Day | Problem | Topic | Approach | Complexity |
 | --- | --- | --- | --- | --- |
 | 1 | Two Sum | Arrays / HashMap | Store visited values and look up the complement | O(n) time, O(n) space |
+| 2 | Maximum Subarray | Arrays | Kadane's algorithm: extend or restart subarray at each index | O(n) time, O(1) space |
