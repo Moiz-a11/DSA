@@ -9,3 +9,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 1 | Two Sum | Arrays / HashMap | Store visited values and look up the complement | O(n) time, O(n) space |
 | 2 | Maximum Subarray | Arrays | Kadane's algorithm: extend or restart subarray at each index | O(n) time, O(1) space |
 | 3 | Best Time to Buy and Sell Stock | Arrays | Track minimum price so far, maximise sell-minus-buy in one pass | O(n) time, O(1) space |
+| 4 | Valid Anagram | Strings | Count letter frequencies in s, decrement while scanning t | O(n) time, O(1) space |
