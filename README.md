@@ -12,3 +12,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 4 | Valid Anagram | Strings | Count letter frequencies in s, decrement while scanning t | O(n) time, O(1) space |
 | 5 | Valid Palindrome | Strings / Two Pointers | Skip non-alphanumeric characters, compare both ends ignoring case | O(n) time, O(1) space |
 | 6 | Longest Substring Without Repeating Characters | Strings / Sliding Window / HashMap | Sliding window with last-seen index map; jump left past duplicates | O(n) time, O(min(n, alphabet)) space |
+| 7 | Valid Parentheses | Stack | Push opening brackets; closing bracket must match stack top | O(n) time, O(n) space |
