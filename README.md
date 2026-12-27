@@ -11,3 +11,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 3 | Best Time to Buy and Sell Stock | Arrays | Track minimum price so far, maximise sell-minus-buy in one pass | O(n) time, O(1) space |
 | 4 | Valid Anagram | Strings | Count letter frequencies in s, decrement while scanning t | O(n) time, O(1) space |
 | 5 | Valid Palindrome | Strings / Two Pointers | Skip non-alphanumeric characters, compare both ends ignoring case | O(n) time, O(1) space |
+| 6 | Longest Substring Without Repeating Characters | Strings / Sliding Window / HashMap | Sliding window with last-seen index map; jump left past duplicates | O(n) time, O(min(n, alphabet)) space |
