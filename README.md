@@ -13,3 +13,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 5 | Valid Palindrome | Strings / Two Pointers | Skip non-alphanumeric characters, compare both ends ignoring case | O(n) time, O(1) space |
 | 6 | Longest Substring Without Repeating Characters | Strings / Sliding Window / HashMap | Sliding window with last-seen index map; jump left past duplicates | O(n) time, O(min(n, alphabet)) space |
 | 7 | Valid Parentheses | Stack | Push opening brackets; closing bracket must match stack top | O(n) time, O(n) space |
+| 8 | Binary Search | Binary Search | Compare the middle element and discard half the search space each step | O(log n) time, O(1) space |
