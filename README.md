@@ -16,3 +16,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 8 | Binary Search | Binary Search | Compare the middle element and discard half the search space each step | O(log n) time, O(1) space |
 | 9 | Reverse Linked List | Linked List | Three pointers (prev, curr, next); flip each link in one pass | O(n) time, O(1) space |
 | 10 | Merge Two Sorted Lists | Linked List | Dummy node + tail pointer; always attach the smaller head, then splice the remainder | O(n + m) time, O(1) space |
+| 11 | Maximum Depth of Binary Tree | Trees / DFS | Recursive DFS: depth is 1 + deeper subtree, empty tree is 0 | O(n) time, O(h) space |
