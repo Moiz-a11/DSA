@@ -18,3 +18,4 @@ Daily DSA practice for campus placements, one problem at a time.
 | 10 | Merge Two Sorted Lists | Linked List | Dummy node + tail pointer; always attach the smaller head, then splice the remainder | O(n + m) time, O(1) space |
 | 11 | Maximum Depth of Binary Tree | Trees / DFS | Recursive DFS: depth is 1 + deeper subtree, empty tree is 0 | O(n) time, O(h) space |
 | 12 | Binary Tree Level Order Traversal | Trees / BFS | Queue BFS: snapshot queue size to collect one level at a time | O(n) time, O(n) space |
+| 13 | Number of Islands | Graphs / DFS | Scan grid; each unvisited land cell starts a DFS flood fill that sinks its island | O(m * n) time, O(m * n) space |
